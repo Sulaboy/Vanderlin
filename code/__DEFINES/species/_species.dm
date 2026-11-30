@@ -2,11 +2,14 @@
 #define SPEC_ID_HUMEN "human"
 #define SPEC_ID_DWARF "dwarf"
 #define SPEC_ID_DWARF_SUBTERRAN "dwarf_subterran"
+#define SPEC_ID_DWARF_ORC "dwarf_orc"
 #define SPEC_ID_AASIMAR "aasimar"
 #define SPEC_ID_ELF "elf"
 #define SPEC_ID_HALF_ELF "halfelf"
 #define SPEC_ID_DROW "drow"
 #define SPEC_ID_HALF_DROW "halfdrow"
+#define SPEC_ID_SNOW_ELF "snowelf"
+#define SPEC_ID_HALF_SNOW_ELF "half_snowelf"
 #define SPEC_ID_TIEFLING "tiefling"
 #define SPEC_ID_HALF_ORC "halforc"
 #define SPEC_ID_RAKSHARI "rakshari"
@@ -21,6 +24,10 @@
 
 #define SPEC_ID_ORC	"orc"
 #define SPEC_ID_GOBLIN	"goblin"
+#define SPEC_ID_GOBLIN_HELL	"goblin_hell"
+#define SPEC_ID_GOBLIN_CAVE	"goblin_cave"
+#define SPEC_ID_GOBLIN_SEA	"goblin_sea"
+#define SPEC_ID_GOBLIN_MOON	"goblin_moon"
 #define SPEC_ID_ROUSMAN	"rousman"
 #define SPEC_ID_ZIZOMBIE "zizombie"
 
@@ -34,6 +41,8 @@
 	SPEC_ID_HALF_ELF,\
 	SPEC_ID_DROW,\
 	SPEC_ID_HALF_DROW,\
+	SPEC_ID_SNOW_ELF,\
+	SPEC_ID_HALF_SNOW_ELF,\
 	SPEC_ID_TIEFLING,\
 	SPEC_ID_HARPY,\
 	SPEC_ID_RAKSHARI,\
@@ -45,6 +54,7 @@
 	SPEC_ID_HALF_ORC,\
 	SPEC_ID_ORC,\
 	SPEC_ID_GOBLIN,\
+	SPEC_ID_DWARF_ORC,\
 	SPEC_ID_ROUSMAN,\
 	SPEC_ID_ZIZOMBIE,\
 	SPEC_ID_HUMAN_SPACE,\
@@ -59,6 +69,8 @@
 	SPEC_ID_HALF_ELF,\
 	SPEC_ID_DROW,\
 	SPEC_ID_HALF_DROW,\
+	SPEC_ID_SNOW_ELF,\
+	SPEC_ID_HALF_SNOW_ELF,\
 	SPEC_ID_HOLLOWKIN,\
 	SPEC_ID_HARPY,\
 	SPEC_ID_TIEFLING,\
@@ -67,6 +79,7 @@
 	SPEC_ID_ORC,\
 	SPEC_ID_ZIZOMBIE,\
 	SPEC_ID_HUMAN_SPACE,\
+	SPEC_ID_DWARF_ORC,\
 )
 
 /// Species where males get underwear, identical to above, elves handled seperately
@@ -78,10 +91,12 @@
 	SPEC_ID_AASIMAR,\
 	SPEC_ID_HALF_ORC,\
 	SPEC_ID_HALF_ELF,\
+	SPEC_ID_HALF_SNOW_ELF,\
 	SPEC_ID_HALF_DROW,\
 	SPEC_ID_ORC,\
 	SPEC_ID_ZIZOMBIE,\
 	SPEC_ID_HUMAN_SPACE,\
+	SPEC_ID_DWARF_ORC,\
 )
 
 // ============ USING NAME
@@ -96,6 +111,8 @@
 	SPEC_ID_HALFLING,\
 	SPEC_ID_DROW,\
 	SPEC_ID_HALF_DROW,\
+	SPEC_ID_SNOW_ELF,\
+	SPEC_ID_HALF_SNOW_ELF,\
 	SPEC_ID_TIEFLING,\
 	SPEC_ID_HARPY,\
 	SPEC_ID_RAKSHARI,\
@@ -105,6 +122,8 @@
 	SPEC_ID_KOBOLD_FORMIKRAG,\
 	SPEC_ID_HOLLOWKIN,\
 	SPEC_ID_HALF_ORC,\
+	SPEC_ID_DWARF_ORC,\
+	SPEC_ID_GOBLIN,\
 )
 
 /// Species not considered discriminated against in Vanderlin. Used for nobility, etc.
@@ -137,6 +156,7 @@
 	SPEC_ID_HUMEN,\
 	SPEC_ID_DWARF,\
 	SPEC_ID_DWARF_SUBTERRAN,\
+	SPEC_ID_DWARF_ORC,\
 	SPEC_ID_AASIMAR,\
 	SPEC_ID_ELF,\
 	SPEC_ID_HALF_ELF,\
@@ -184,6 +204,7 @@
 	SPEC_ID_RAKSHARI,\
 	SPEC_ID_ELF,\
 	SPEC_ID_HALF_ELF,\
+	SPEC_ID_DROW,\
 	SPEC_ID_HALF_DROW,\
 	SPEC_ID_DWARF,\
 )
@@ -206,6 +227,8 @@
 	SPEC_ID_HALF_ELF,\
 	SPEC_ID_DROW,\
 	SPEC_ID_HALF_DROW,\
+	SPEC_ID_SNOW_ELF,\
+	SPEC_ID_HALF_SNOW_ELF,\
 )
 
 /// Guard Species - No Orcs or Dark Elf
@@ -226,6 +249,7 @@
 	SPEC_ID_MEDICATOR,\
 	SPEC_ID_HOLLOWKIN,\
 	SPEC_ID_HALF_ORC,\
+	SPEC_ID_DWARF_ORC,\
 )
 
 /// Vanderlin monarch
@@ -302,11 +326,16 @@
 #define RACES_PLAYER_HERETICAL_RACE list(\
 	SPEC_ID_DROW,\
 	SPEC_ID_HALF_DROW,\
+	SPEC_ID_SNOW_ELF,\
+	SPEC_ID_HALF_SNOW_ELF,\
 	SPEC_ID_TIEFLING,\
 	SPEC_ID_HALF_ORC,\
 	SPEC_ID_KOBOLD,\
 	SPEC_ID_RAKSHARI,\
 	SPEC_ID_HOLLOWKIN,\
+	SPEC_ID_DWARF_ORC,\
+	SPEC_ID_SNOW_ELF,\
+	SPEC_ID_HALF_SNOW_ELF,\
 )
 
 /// Species that use the base human body, adjusted or otherwise
@@ -319,6 +348,8 @@
 	SPEC_ID_HALF_ELF,\
 	SPEC_ID_DROW,\
 	SPEC_ID_HALF_DROW,\
+	SPEC_ID_SNOW_ELF,\
+	SPEC_ID_HALF_SNOW_ELF,\
 	SPEC_ID_TIEFLING,\
 	SPEC_ID_HARPY,\
 	SPEC_ID_RAKSHARI,\
@@ -326,6 +357,7 @@
 	SPEC_ID_MEDICATOR,\
 	SPEC_ID_HOLLOWKIN,\
 	SPEC_ID_HALF_ORC,\
+	SPEC_ID_ORC,\
 	SPEC_ID_ZIZOMBIE,\
 )
 
@@ -334,6 +366,7 @@
 #define SPECIES_CANNIBAL_MEN list(\
 	SPEC_ID_HUMEN,\
 	SPEC_ID_DWARF,\
+	SPEC_ID_DWARF_ORC,\
 	SPEC_ID_AASIMAR,\
 	SPEC_ID_ELF,\
 	SPEC_ID_HALF_ELF,\
@@ -352,4 +385,19 @@
 
 #define SPECIES_CANNIBALISM_KOBOLD list(\
 	SPEC_ID_KOBOLD,\
+)
+//Used in aiming, yes it's awful how I used each and every species but I made it use normal id instead id_override
+#define SPECIES_SHORTIES list(\
+	SPEC_ID_DWARF,\
+	SPEC_ID_HALFLING,\
+	SPEC_ID_KOBOLD,\
+	SPEC_ID_ROUSMAN,\
+	SPEC_ID_GOBLIN,\
+	SPEC_ID_GOBLIN_HELL,\
+	SPEC_ID_GOBLIN_CAVE,\
+	SPEC_ID_GOBLIN_SEA,\
+	SPEC_ID_GOBLIN_MOON,\
+	SPEC_ID_KOBOLD_FORMIKRAG,\
+	SPEC_ID_DWARF_SUBTERRAN,\
+	SPEC_ID_DWARF_ORC,\
 )

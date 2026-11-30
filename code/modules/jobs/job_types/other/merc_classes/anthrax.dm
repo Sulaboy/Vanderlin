@@ -47,6 +47,7 @@
 	allowed_races = list(SPEC_ID_DROW)
 	outfit = /datum/outfit/mercenary/anthrax
 	category_tags = list(CTAG_MERCENARY)
+	allowed_patrons = list(/datum/patron/divine/ravox)
 	total_positions = 5
 	cmode_music = 'sound/music/cmode/adventurer/CombatOutlander3.ogg'
 
@@ -78,7 +79,7 @@
 
 /datum/outfit/mercenary/anthrax
 	name = "Anthrax (Mercenary)"
-	shoes = /obj/item/clothing/shoes/boots
+	shoes = /obj/item/clothing/shoes/boots/darkboots
 	belt = /obj/item/storage/belt/leather/mercenary/black
 	pants = /obj/item/clothing/pants/trou/shadowpants
 	backl = /obj/item/storage/backpack/satchel
